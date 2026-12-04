@@ -34,6 +34,7 @@ function App() {
         )}
       </header>
       {page}
+      <footer className="app-footer">recon@2026</footer>
     </div>
   )
 }
